@@ -1,0 +1,5 @@
+{
+  "name": "Nomnominator Builder",
+  "description": "A client-side restaurant website builder powered by Gemini. Upload large menu JSONs, configure layouts via chat, and export a ready-to-deploy React application.",
+  "requestFramePermissions": []
+}
